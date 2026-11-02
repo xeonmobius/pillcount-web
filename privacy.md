@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Privacy Policy
 
-**Last updated: October 1, 2026**
+**Last updated: November 2, 2026**
 
 This Privacy Policy describes how Shannon Chowdhury ("**PillCount**," "**we**," "**us**") handles information in connection with the PillCount mobile app (the "**App**").
 
@@ -14,7 +14,7 @@ This Privacy Policy describes how Shannon Chowdhury ("**PillCount**," "**we**," 
 - **Account / identifier.** The App does not require you to create an account or provide a name, email, or password to use its features. The App may use a locally generated, anonymous identifier to manage your session and free-tier usage.
 - **Subscription data (purchase history).** If you purchase PillCount Pro, billing is handled by **Apple** (App Store) or **Google** (Google Play), and subscription/entitlement management is handled by our service provider **RevenueCat**. To verify your entitlement we receive **purchase history** (such as the subscription's status, product ID, and expiry date) tied to a **device or other identifier** — not your full payment details. This is the only personal data the App links to you, and it exists solely so the App can restore your Pro access.
 - **Feedback.** If you contact us via our feedback form (Google Forms), any information you submit is processed by Google and received by us as configured by that form.
-- **Usage / diagnostics.** **We do not collect usage analytics, crash data, or telemetry.** The App contains no third-party analytics or advertising SDKs.
+- **Usage analytics.** We collect anonymous, aggregated usage statistics (for example, which app screens and counting features are used) via the third-party analytics provider **PostHog** to improve the App. These analytics never include your images, camera data, prescription or drug information, barcodes, or pill counts. Analytics are tied to a locally generated anonymous identifier — not to you or your account — and no crash logs or advertising identifiers are collected.
 
 ## 2. How We Use Information
 
@@ -25,7 +25,7 @@ This Privacy Policy describes how Shannon Chowdhury ("**PillCount**," "**we**," 
 
 ## 3. How We Share Information
 
-We do **not** sell your personal information. We share information only: (a) with our service providers that support the App (**Apple**, **Google** for billing and forms, and **RevenueCat** for entitlement management), each under their own terms; (b) to comply with law; or (c) in connection with a sale or transfer of our business (with confidentiality obligations).
+We do **not** sell your personal information. We share information only: (a) with our service providers that support the App (**Apple**, **Google** for billing and forms, **RevenueCat** for entitlement management, and **PostHog** for anonymous usage analytics), each under their own terms; (b) to comply with law; or (c) in connection with a sale or transfer of our business (with confidentiality obligations).
 
 ## 4. Data Retention
 
