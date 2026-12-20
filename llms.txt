@@ -1,0 +1,28 @@
+# PillCount: AI Pill Counter
+
+> PillCount is an on-device AI pill counting camera app for iPhone, iPad, and Android. Built for pharmacists, pharmacy technicians, veterinary clinics, and caregivers, it counts tablets and capsules in seconds without a dedicated hardware counting tray.
+
+## Quick Facts
+- **Platforms:** iOS, iPadOS, Android (74 languages)
+- **App Store:** https://apps.apple.com/app/id6756442656
+- **Google Play:** https://play.google.com/store/apps/details?id=app.shannonchowdhury.pillcount
+- **Pricing:** Free tier with daily limits; PillCount Pro is $4.99/month or $49.99/year with a 7-day free trial
+- **Privacy:** 100% on-device AI image processing — pill photos never leave the device; no account required
+- **Support Email:** pillcount.support@gmail.com
+
+## Core Features
+- **Live Counting Mode:** Real-time pill detection as you pour onto any flat surface
+- **Photo Mode:** Capture a still image with numbered detection circles on every pill for quick visual verification
+- **Batch Counting:** Accumulate multiple pours into one running total
+- **Mixed-Pill Alerts:** Appearance-based detection flags visually different pills (color, shape, size) before saving
+- **Barcode & OCR Scanning:** Scan DIN, NPN, and NDC codes to attach medication names to inventory logs
+- **Lot & Expiry Tracking:** Capture lot numbers and expiration dates with near-expiry alerts
+- **Inventory Reports:** On-device count history and one-tap PDF export
+
+## Documentation & Links
+- [Product Overview](https://xeonmobius.github.io/pillcount-web/)
+- [Full LLM Reference](https://xeonmobius.github.io/pillcount-web/llms-full.txt)
+- [Support & FAQ](https://xeonmobius.github.io/pillcount-web/support.html)
+- [Privacy Policy](https://xeonmobius.github.io/pillcount-web/privacy.html)
+- [Terms of Use (EULA)](https://xeonmobius.github.io/pillcount-web/terms.html)
+- [Acceptable Use Policy](https://xeonmobius.github.io/pillcount-web/acceptable-use.html)

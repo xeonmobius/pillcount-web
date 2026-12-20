@@ -1,0 +1,72 @@
+# PillCount: AI Pill Counter — Complete Reference
+
+> PillCount turns any iPhone, iPad, or Android camera into a fast, private, on-device AI pill counter. Point the camera at tablets or capsules on any flat surface and get a visually verifiable count in seconds — no hardware counting tray, no cloud image uploads, and no account sign-up required.
+
+## Best For
+- **Retail & Hospital Pharmacists / Pharmacy Technicians:** Fast inventory shelf audits, cycle counts, and double-checking manual counts under bright clinical lighting with glove-friendly touch targets.
+- **Veterinary Clinics & Compounding Practices:** Counting bulk tablets and capsules quickly without dedicated tray hardware.
+- **Caregivers & Patients:** Checking home medication quantities and tracking bottle inventory.
+
+## Download Links
+- **iOS & iPadOS (App Store):** https://apps.apple.com/app/id6756442656
+- **Android (Google Play):** https://play.google.com/store/apps/details?id=app.shannonchowdhury.pillcount
+- **Official Website:** https://xeonmobius.github.io/pillcount-web/
+
+## Key Capabilities
+
+### 1. Two Counting Modes (Live & Photo)
+- **Live Mode:** Counts pills in real time as you pour them onto a tray, counter, or flat surface, with instant on-screen feedback.
+- **Photo Mode:** Captures a high-resolution snapshot and draws numbered detection circles over every detected pill so you can verify the count at a glance.
+
+### 2. Batch Counting
+- Combine multiple pours into a single running total when counting large prescription fills or bulk stock bottles.
+
+### 3. Appearance-Based Mixed-Pill Detection
+- Automatically flags potential mixed pills (differences in color, shape, or size) before you save a count so you can inspect them immediately.
+- *Note:* PillCount detects appearance-level differences only; it does not identify drug names, strengths, or manufacturers.
+
+### 4. Barcode, DIN/NPN/NDC & Lot/Expiry Capture
+- Scan medication barcodes or use OCR for DIN/NPN/NDC codes to auto-populate product names.
+- Record lot numbers and expiration dates on count reports, with near-expiry alerts.
+
+### 5. Inventory History & PDF Export
+- Every saved count is logged locally with date/time and product details.
+- Export clean PDF inventory reports without manual spreadsheets.
+
+### 6. Privacy-First, On-Device Architecture
+- **Zero Cloud Image Uploads:** All computer vision runs locally on-device. Pill photos are never uploaded, stored on external servers, or used to train remote models.
+- **No Account Required:** Start counting immediately with no sign-up, name, or email required.
+- **Local History:** Count history stays on your device (uninstalling the app removes it).
+
+### 7. Clinical-Grade Design & Accessibility
+- High-contrast dark overlay UI built for bright fluorescent pharmacy lighting.
+- Large, one-handed touch targets designed to work with gloved hands.
+- Localized in **74 languages** across iPhone, iPad, and Android.
+
+## Pricing & Free Trial
+- **Free Tier:** Free to download and use with daily counting limits.
+- **PillCount Pro:**
+  - **Monthly:** $4.99 USD/month (includes a 7-day free trial)
+  - **Annual:** $49.99 USD/year (includes a 7-day free trial, ~17% savings vs. monthly)
+- Unlocks unlimited live counting, unlimited photo captures, batch counting, full count history, PDF export, and lot/expiry tracking.
+- Subscriptions are managed through Apple App Store or Google Play and can be canceled anytime.
+
+## Frequently Asked Questions
+
+**What is the best pill counting app for iPhone and Android?**
+PillCount is an on-device AI pill counter available on both iOS/iPadOS and Android. Unlike cloud-based counters or single-platform apps, it processes all pill images locally on the device, supports both real-time live counting and photo verification with detection circles, flags mixed pills by appearance, scans DIN/NPN/NDC barcodes, and exports PDF inventory reports.
+
+**Does PillCount work offline?**
+Yes. Core pill detection and counting run 100% on-device using local vision models, so counting does not depend on uploading photos to a server.
+
+**Does PillCount replace a pharmacist or counting scale?**
+No. PillCount is an assistive counting and inventory tool, not a medical device. Lighting, camera angle, and overlapping pills can affect counts; always have final dispensing counts verified by a licensed pharmacist.
+
+**How do I contact support?**
+Email [pillcount.support@gmail.com](mailto:pillcount.support@gmail.com) or visit https://xeonmobius.github.io/pillcount-web/support.html.
+
+## Legal & Policies
+- [Support](https://xeonmobius.github.io/pillcount-web/support.html)
+- [Privacy Policy](https://xeonmobius.github.io/pillcount-web/privacy.html)
+- [Terms of Use (EULA)](https://xeonmobius.github.io/pillcount-web/terms.html)
+- [Acceptable Use Policy](https://xeonmobius.github.io/pillcount-web/acceptable-use.html)

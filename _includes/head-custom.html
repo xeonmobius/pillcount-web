@@ -1,0 +1,112 @@
+<link rel="alternate" type="text/markdown" href="{{ '/llms.txt' | relative_url }}" title="LLMs Summary" />
+<link rel="alternate" type="text/markdown" href="{{ '/llms-full.txt' | relative_url }}" title="LLMs Full Documentation" />
+
+{% if page.url == "/" or page.url == "/index.html" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "PillCount: AI Pill Counter",
+  "alternateName": ["PillCount", "PillCount Pro"],
+  "applicationCategory": "MedicalApplication",
+  "applicationSubCategory": "Pharmacy & Inventory Utility",
+  "operatingSystem": "iOS, iPadOS, Android",
+  "description": "PillCount is an on-device AI pill counting camera app for iPhone, iPad, and Android. Point the camera at tablets or capsules on any flat surface to get a count in seconds with live real-time counting, photo capture with detection circles, appearance-based mixed-pill alerts, DIN/NPN/NDC barcode scanning, lot and expiry tracking, and PDF/CSV inventory reports.",
+  "url": "https://xeonmobius.github.io/pillcount-web/",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6756442656",
+    "https://play.google.com/store/apps/details?id=app.shannonchowdhury.pillcount"
+  ],
+  "installUrl": "https://apps.apple.com/app/id6756442656",
+  "softwareVersion": "1.1.1",
+  "author": {
+    "@type": "Person",
+    "name": "Shannon Chowdhury"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "PillCount",
+    "url": "https://xeonmobius.github.io/pillcount-web/",
+    "email": "pillcount.support@gmail.com"
+  },
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Free Tier",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Free camera pill counting with daily limits."
+    },
+    {
+      "@type": "Offer",
+      "name": "PillCount Pro Monthly",
+      "price": "4.99",
+      "priceCurrency": "USD",
+      "description": "Unlimited live and photo pill counting, batch counting, count history, PDF export, and lot/expiry tracking. Includes a 7-day free trial."
+    },
+    {
+      "@type": "Offer",
+      "name": "PillCount Pro Annual",
+      "price": "49.99",
+      "priceCurrency": "USD",
+      "description": "Unlimited live and photo pill counting, batch counting, count history, PDF export, and lot/expiry tracking. Includes a 7-day free trial."
+    }
+  ],
+  "featureList": [
+    "Live real-time pill counting as you pour",
+    "Photo capture mode with numbered detection circles on every pill",
+    "100% on-device AI vision processing (no pill photos uploaded)",
+    "Appearance-based mixed-pill alerts before saving",
+    "Barcode and OCR scanning for DIN/NPN/NDC product codes",
+    "Lot number and expiration date capture with near-expiry alerts",
+    "Count history and PDF inventory report export",
+    "Batch counting for large fills",
+    "Works on iPhone, iPad, and Android in 74 languages"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6756442656",
+    "https://play.google.com/store/apps/details?id=app.shannonchowdhury.pillcount"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is PillCount and who is it for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PillCount is an AI-powered pill counting app for iPhone, iPad, and Android built for pharmacists, pharmacy technicians, veterinary clinics, and caregivers. It turns a phone or tablet camera into a fast pill counter without needing a dedicated hardware counting tray."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does PillCount process pill photos on-device or in the cloud?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "All pill detection and counting runs 100% on-device using local vision models. Images captured for counting are never uploaded, stored on external servers, or shared."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can PillCount detect mixed pills?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. PillCount includes appearance-based mixed-pill detection that flags visual differences in color, shape, or size before you save a count. It does not identify specific drug names or dosages and does not replace pharmacist verification."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does PillCount cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PillCount is free to download with daily counting limits. PillCount Pro unlocks unlimited live and photo counting, batch counting, count history, PDF export, and lot/expiry tracking for $4.99/month or $49.99/year after a 7-day free trial."
+      }
+    }
+  ]
+}
+</script>
+{% endif %}

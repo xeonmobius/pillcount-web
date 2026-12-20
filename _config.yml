@@ -1,3 +1,8 @@
-title: PillCount
-description: Legal documents for the PillCount app
+title: PillCount — AI Pill Counter App
+description: Count pills, tablets, and capsules in seconds with your phone camera. On-device AI pill counter for iPhone, iPad, and Android with live mode, mixed-pill alerts, and inventory reports.
+url: https://xeonmobius.github.io
+baseurl: /pillcount-web
 theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
